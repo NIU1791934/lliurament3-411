@@ -2,3 +2,4 @@ hola
 Hola mon
 Adeu mon
 ultima actualitzacio
+altre
