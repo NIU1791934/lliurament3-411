@@ -1,2 +1,4 @@
-text
 hola
+Hola mon
+Adeu mon
+ultima actualitzacio
